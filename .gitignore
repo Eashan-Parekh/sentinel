@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sentinel data: databases and monitoring configuration hold personal file paths
+data/*
+!data/.gitkeep
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+sentinel.lock
+
+# Exported reports (they contain file paths)
+sentinel-report*.csv
+sentinel-report*.json
+
+# Temporary files
+*.tmp
+*.log
+*.partial
+*.swp
+*~
+
+# Editors, IDEs and macOS
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+
+# Secrets
+.env
+.env.*
